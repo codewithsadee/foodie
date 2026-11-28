@@ -1251,7 +1251,7 @@ textarea.input-field {
 }
 
 .footer-form .btn {
-  font-size: var(--fs-15);
+  font-size: var(--fs-4);
   --height: 40px;
   --padding-inline: 25px;
 }
