@@ -45,6 +45,16 @@ Windows:
 git clone https://github.com/codewithsadee/foodie.git
 ```
 
+### Tests
+
+The scroll pipeline is covered by a small Node test suite that needs no dependencies:
+
+```bash
+node --test tests/scroll-pipeline.test.js
+```
+
+It checks that only one passive scroll listener is registered, that updates are coalesced into one animation frame, and that the header, back-to-top button and delivery animation still behave as before.
+
 ### Contact
 
 If you want to contact with me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
